@@ -9,10 +9,11 @@ int Ackermann(int m, int n) {
 
 int main() {
     int m, n;
-    cout << "¿é¤J m ©M n : ";
+    cout << "Â¿Ã©Â¤J m Â©M n : ";
     while (cin >> m >> n) {
         cout << "Ackermann(" << m << ", " << n << ") = " << Ackermann(m, n) << endl;
-        cout << "¿é¤J m ©M n : ";
+        cout << "Â¿Ã©Â¤J m Â©M n : ";
     }
     return 0;
+
 }
